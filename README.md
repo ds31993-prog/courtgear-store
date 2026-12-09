@@ -1,4 +1,3 @@
-# courtgear-store
 # COURTGEAR — Basketball Store (2-page static website)
 
 โปรเจกต์เว็บไซต์ตัวอย่างร้านอุปกรณ์บาสเกตบอล มี 2 หน้า: Home และ Products
